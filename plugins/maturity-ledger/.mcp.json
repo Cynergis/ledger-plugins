@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maturity-ledger": {
+      "type": "http",
+      "url": "https://assessments.cynergis.com/mcp"
+    }
+  }
+}

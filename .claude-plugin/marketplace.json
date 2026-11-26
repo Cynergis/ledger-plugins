@@ -1,0 +1,20 @@
+{
+  "name": "ledger-plugins",
+  "owner": {
+    "name": "Cynergis",
+    "url": "https://cynergis.ai"
+  },
+  "metadata": {
+    "description": "Claude plugins for the Maturity Ledger by Cynergis"
+  },
+  "plugins": [
+    {
+      "name": "maturity-ledger",
+      "source": "./plugins/maturity-ledger",
+      "description": "Run AI in the SDLC maturity assessments in the Maturity Ledger by Cynergis. Say \"Hi Ledger\" to start. Needs a Ledger account.",
+      "author": { "name": "Cynergis" },
+      "category": "productivity",
+      "keywords": ["maturity-ledger", "ai-sdlc", "maturity-assessment", "outlook"]
+    }
+  ]
+}
